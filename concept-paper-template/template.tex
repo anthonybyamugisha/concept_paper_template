@@ -1,0 +1,233 @@
+%++++++++++++++++++++++++++++++++++++++++
+% Don't modify this section unless you know what you're doing!
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage{hyperref}
+\usepackage{fullpage}
+\renewcommand{\baselinestretch}{1.5} 
+\usepackage{cite}
+\usepackage{placeins}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{diagbox}
+\usepackage{multirow}
+\usepackage{comment}
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
+\usepackage{longtable}
+\usepackage[table]{xcolor}
+\usepackage[margin=1in,letterpaper]{geometry}
+\usepackage{nomencl}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage{titlesec}
+
+%Appendicies 
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\geometry{top=1in, bottom=1in, left=1in, right=1in}
+
+\makenomenclature
+\usepackage{textcomp}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\makeatletter
+\let\NAT@parse\undefined
+\makeatother
+
+\hypersetup{
+	pdftitle={[PROPOSAL_TYPE] by [STUDENT_NAME]},
+   colorlinks=true,
+   citecolor=blue,
+   linkcolor=blue,
+   urlcolor=blue
+}
+\usepackage[page,toc,titletoc,title]{appendix}
+\usepackage{tocloft}
+%++++++++++++++++++++++++++++++++++++++++++++++++++
+\begin{document}
+\begin{titlepage}
+\begin{center}
+\includegraphics[width=1\textwidth]{images/muk-logo.png}\\[0.1in]
+\vspace{2em}%
+% Title
+{\Large\textbf{[YOUR_RESEARCH_TOPIC]}}\\[3.8em]
+
+\vspace{0.5em}%
+\normalsize by\\%
+\vspace{1em}
+\textup{\small {\bf [STUDENT_NAME]}\\
+\vspace{0.5em}
+$[STUDENT_NUMBER]$\\
+\vspace{0.5em}
+$[STUDENT_REGISTRATION_NUMBER]$\\
+\vspace{0.5em}
+\url{[STUDENT_EMAIL]}\\
+}
+ \vspace{0.5em}%
+{\bf Department of Computer Science \\ School of Computing \& Informatics Technology}\\[0.3in]
+
+\emph{A Research Proposal Submitted to the School of Computing and Information 
+technology for the study in partial fulfillment of the requirements for the Award of 
+the Degree of Bachelor of Science in Computer Science of Makerere University.}
+\vspace{1.5em}
+
+% Supervisors
+\normalsize {\bf Supervisor} \\
+Dr. Arinaitwe Irene\\
+\url{irenedats@gmail.com}\\
+
+\vspace{0.3em}
+
+April 2026
+\end{center}
+
+\end{titlepage}
+
+\printnomenclature[3cm]
+                
+\pagebreak 
+\pagenumbering{arabic}
+\section*{SECTION 1}
+
+% ===================================
+% 1.0 INTRODUCTION
+% ===================================
+% This section should provide a general overview of your research topic.
+% Include background context that helps readers understand why this research matters.
+% Keep it clear and engaging to motivate the reader.
+\subsection*{1.0 Introduction}
+
+% Provide historical context, relevant statistics, and existing knowledge related to your topic.
+% Explain how your research fits into the broader field. Cite key literature and previous work.
+\subsection*{1.1 Background to the Study}
+
+% Clearly articulate the specific problem your research addresses.
+% Explain the gap in knowledge or the issue that needs to be solved.
+% Make it clear why this problem is worth investigating.
+\subsection*{1.2 Problem Statement}
+
+% State what your research aims to achieve. Be specific and measurable.
+\subsection*{1.3 Study Objectives}
+
+% Define the overarching goal of your research.
+\subsubsection*{1.3.1 Main Objective}
+
+% Break down the main objective into 3-5 specific, measurable sub-objectives.
+% Each should be achievable within the scope of your research.
+\subsubsection*{1.3.2 Specific Objectives}
+\begin{enumerate}[leftmargin=1.2cm,label=\arabic*)]
+    \item [First specific objective]
+    \item [Second specific objective]
+    \item [Third specific objective]
+    \item [Additional objectives as needed]
+
+% Explain the significance and relevance of your research.
+% Discuss potential contributions to your field, practical applications, and benefits.
+\subsection*{1.4 Justification for the Study}
+
+% Define the boundaries of your research.
+% Specify what will and will not be covered, geographical/temporal/subject limitations.
+\subsection*{1.5 Scope}
+
+\section*{SECTION 2}
+
+% ===================================
+% 2.0 LITERATURE REVIEW
+% ===================================
+% Review existing research and theoretical frameworks relevant to your topic.
+% Organize by themes or concepts. Critically analyze and synthesize findings.
+% Identify gaps in current knowledge that your research will address.
+\subsection*{2.0 Literature Review}
+
+\section*{SECTION 3}
+
+% ===================================
+% 3.0 RESEARCH METHODOLOGY
+% ===================================
+% Explain how you will conduct the research and justify your approach.
+\subsection*{3.0 Research Methodology}
+
+% Describe your research design (quantitative, qualitative, mixed methods, etc.).
+% Justify why this approach is appropriate for your research questions.
+\subsubsection*{3.1 Research Procedure / Approach}
+
+% Explain where and how you will collect data (surveys, interviews, experiments, etc.).
+% Detail your sampling strategy, sample size, and data collection timeline.
+\subsubsection*{3.2 Data Collection Procedure}
+
+% Describe the methods and tools you will use to analyze the collected data.
+% Include statistical methods, software tools, or qualitative analysis frameworks.
+\subsubsection*{3.3 Data Analysis Procedure}
+
+% Define metrics for evaluating the quality and validity of your results.
+% Include accuracy measures, reliability indicators, or validation methods.
+\subsubsection*{3.4 Parameters Used to Judge Accuracy}
+
+% Explain how you will prepare data for analysis or model development.
+% Describe train/test splits, preprocessing steps, and data validation methods.
+\subsubsection*{3.5 Preparing Data, Train, and Test}
+
+% Address ethical issues: informed consent, data privacy, potential harm, bias, etc.
+% Explain how you will ensure ethical compliance in your research.
+\subsubsection*{3.6 Ethical Considerations}
+
+\renewcommand{\refname}{REFERENCES}
+{\footnotesize\bibliographystyle{IEEEtran}
+\bibliography{references}}
+
+\newpage
+\appendix
+% ===================================
+% APPENDIX A: BUDGET
+% ===================================
+% Provide a detailed breakdown of all costs associated with your research.
+% Include personnel, equipment, materials, software, and other expenses.
+% Adjust currency and amounts as appropriate for your context.
+\section*{APPENDIX A: Budget}
+\begin{center}
+\small
+\begin{tabular}{p{0.7cm}p{7.6cm}p{2.4cm}p{2.6cm}}
+\toprule
+\textbf{No.} & \textbf{Activity / Item} & \textbf{Qty.} & \textbf{Cost ([CURRENCY])} \\
+\midrule
+1 & [Research activity or item 1] & [Quantity] & [Amount] \\
+2 & [Research activity or item 2] & [Quantity] & [Amount] \\
+3 & [Research activity or item 3] & [Quantity] & [Amount] \\
+4 & [Research activity or item 4] & [Quantity] & [Amount] \\
+5 & [Research activity or item 5] & [Quantity] & [Amount] \\
+6 & [Research activity or item 6] & [Quantity] & [Amount] \\
+7 & Contingency (10-15\%) & [Lump sum] & [Amount] \\
+\midrule
+ & \textbf{Total Estimated Budget} &  & \textbf{[TOTAL]} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% ===================================
+% APPENDIX B: WORK PLAN / TIMELINE
+% ===================================
+% Outline the major phases of your research with estimated timelines.
+% Ensure the timeline is realistic and accounts for potential delays.
+\section*{APPENDIX B: Work Plan / Timeline}
+\begin{center}
+\small
+\begin{tabular}{p{0.7cm}p{7.6cm}p{3.2cm}}
+\toprule
+\textbf{No.} & \textbf{Activity} & \textbf{Duration} \\
+\midrule
+1 & [Phase 1: Planning and Literature Review] & [Duration] \\
+2 & [Phase 2: Data Collection / Preparation] & [Duration] \\
+3 & [Phase 3: Analysis / Development] & [Duration] \\
+4 & [Phase 4: Results Compilation] & [Duration] \\
+5 & [Phase 5: Writing and Editing] & [Duration] \\
+6 & [Phase 6: Final Review and Submission] & [Duration] \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}
